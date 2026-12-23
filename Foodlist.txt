@@ -1,0 +1,31 @@
+Pizza Napoletana: Flour, Tomato, Mozzarella, Basil, Olive Oil, Oregano, Yeast, Salt
+Tonkotsu Ramen: Ramen noodles, Pork, Stock, Pork Fat, Eggs, Scallions, Bamboo shoots, Nori
+Shawarma: Lamb or Beef or Chicken, Pita Bread, Onion, Garlic, Cinnamon
+Korean Fried Chicken: Chicken, Ginger, Corn Starch or Potato Starches, Rice Wine, Vegetable Oil, Black Pepper, Salt
+Tagliatelle: Tagliatelle, Ground Beef or Ground Chicken, Pancetta, Tomato Paste, Red Wine Or White Wine, Carrot
+Tiramisu: Mascarpone, Eggs, Sugar, Ladyfingers, Coffee, Cocoa Powder, Rum or Marsala Wine
+Brisket: Beef Brisket, Onion, Garlic, Beef Stock, Paprika, Black Pepper, Salt
+Sushi: Sushi Rice, Rice Vinegar, Nori, Fish (e.g., Salmon, Tuna), Soy Sauce, Wasabi, Pickled Ginger
+Pasta: Durum Wheat Semolina, Eggs or Water, Salt
+Spaghetti: Spaghetti Noodles, Tomato Sauce, Garlic, Olive Oil, Parmesan, Basil
+Butter Chicken: Chicken, Tomato Puree, Butter, Cream, Garlic, Ginger, Garam Masala, Chili Powder
+Steak: Beef Steak, Salt, Black Pepper, Butter, Garlic, Rosemary
+Soup: Stock or Broth, Vegetables (e.g., Carrots, Celery, Onion), Salt, Pepper, Herbs
+Tacos: Tortillas, Ground Beef or Chicken, Lettuce, Tomato, Cheese, Onion, Salsa
+Paella: Rice, Saffron, Chicken, Shrimp, Mussels, Peas, Bell Pepper, Olive Oil
+Burrito: Flour Tortilla, Rice, Beans, Beef or Chicken, Cheese, Sour Cream, Guacamole
+Fish and Chips: White Fish (e.g., Cod), Potatoes, Flour, Beer or Soda Water, Salt, Vinegar
+Poutine: French Fries, Cheese Curds, Brown Gravy
+Tajine: Lamb or Chicken, Onion, Garlic, Dried Fruits (e.g., Apricots), Olives, Cumin, Ginger, Cinnamon
+Sesame Chicken and Rice: Chicken, Soy Sauce, Sesame Oil, Honey, Rice, Garlic, Ginger, Cornstarch
+Sweet Potato Fries: Sweet Potatoes, Olive Oil, Paprika, Salt, Pepper
+Chicken Tenders: Chicken Breast, Flour, Eggs, Breadcrumbs, Salt, Pepper, Oil
+Caesar Salad: Romaine Lettuce, Croutons, Parmesan, Caesar Dressing (Egg, Anchovy, Garlic, Lemon Juice, Olive Oil)
+Macaroni and Cheese: Macaroni Pasta, Cheddar Cheese, Milk, Butter, Flour, Salt
+Mozzarella Sticks: Mozzarella, Flour, Eggs, Breadcrumbs, Oil, Oregano
+French Fries: Potatoes, Oil, Salt
+Crepes: Flour, Eggs, Milk, Butter, Salt, Sugar (optional)
+Pho: Rice Noodles, Beef or Chicken, Beef Broth, Onion, Ginger, Star Anise, Fish Sauce, Basil
+Croissant: Flour, Butter, Milk, Sugar, Yeast, Salt
+Falafel: Chickpeas, Onion, Garlic, Parsley, Cumin, Coriander, Flour, Baking Powder
+Apple Pie: Apples, Sugar, Cinnamon, Nutmeg, Flour, Butter, Pie Crust
